@@ -4023,7 +4023,7 @@
   },
   "venues": {
     "ao": 6,
-    "game": 16,
+    "game": 12,
     "wren": 16,
     "au": 16,
     "protocol": 112,
@@ -4053,10 +4053,11 @@
     "zq": 4,
     "vox": 2,
     "yeet": 16,
-    "aq": 20,
+    "aq": 16,
     "pewt": 11,
     "txyz": 20,
     "tzxy": 20,
+    "catm": 12,
     "www": 6,
     "st": 1,
     "lo": 6,
@@ -4086,7 +4087,6 @@
     "oxyz": 1,
     "qn": 1,
     "ai": 4,
-    "catm": 12,
     "spcl": 7,
     "ay": 4,
     "ddty": 1,
@@ -4094,7 +4094,7 @@
     "miau": 2,
     "cat": 16,
     "dadu": 2,
-    "beat": 20
+    "beat": 16
   },
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",
