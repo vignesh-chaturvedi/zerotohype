@@ -1,5 +1,35 @@
 [
   {
+    "time": "2026-12-02T02:10:39.447Z",
+    "network": "mainnet",
+    "area": "HIP-4",
+    "summary": "HIP-4 venue has no live outcomes any more: `txyz`"
+  },
+  {
+    "time": "2026-12-02T02:10:39.447Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `hdpb` (hyperdrive probe dex)"
+  },
+  {
+    "time": "2026-12-02T02:10:39.447Z",
+    "network": "testnet",
+    "area": "HIP-4",
+    "summary": "New HIP-4 venue with live outcomes: `rain` (3)"
+  },
+  {
+    "time": "2026-12-02T02:10:39.447Z",
+    "network": "testnet",
+    "area": "HIP-4",
+    "summary": "New HIP-4 venue with live outcomes: `xft` (1)"
+  },
+  {
+    "time": "2026-12-02T02:10:39.447Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Hyperps](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/hyperps)"
+  },
+  {
     "time": "2026-11-30T08:08:13.857Z",
     "network": "testnet",
     "area": "HIP-4",

@@ -4019,11 +4019,16 @@
           "0xdde12a92eb2cff0614801c34a01c302185bd1895"
         ]
       }
+    },
+    "hdpb": {
+      "fullName": "hyperdrive probe dex",
+      "oracleUpdater": null,
+      "grants": {}
     }
   },
   "venues": {
     "ao": 6,
-    "flp": 20,
+    "ae": 20,
     "wren": 16,
     "au": 16,
     "protocol": 112,
@@ -4038,13 +4043,15 @@
     "ad": 6,
     "aq": 16,
     "aa": 4,
-    "sdn": 6,
+    "sdn": 7,
     "flip": 18,
     "kelp": 9,
+    "omen": 2,
     "hehe": 6,
     "txyc": 20,
     "txya": 20,
     "at": 9,
+    "flp": 20,
     "tyzz": 20,
     "ax": 8,
     "abaa": 10,
@@ -4053,16 +4060,17 @@
     "zq": 4,
     "vox": 2,
     "yeet": 16,
-    "game": 20,
+    "game": 12,
     "pewt": 11,
     "txyz": 20,
     "tzxy": 20,
+    "rain": 3,
     "www": 6,
     "st": 1,
     "lo": 6,
     "abac": 7,
     "xcds": 5,
-    "cat": 16,
+    "cat": 12,
     "adf": 2,
     "of": 9,
     "abad": 7,
@@ -4089,12 +4097,11 @@
     "ai": 4,
     "catm": 12,
     "spcl": 7,
-    "ae": 20,
     "ay": 4,
     "ddty": 1,
-    "omen": 3,
     "miau": 2,
-    "dadu": 2
+    "dadu": 2,
+    "xft": 1
   },
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",
