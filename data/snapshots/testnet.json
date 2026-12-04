@@ -4024,6 +4024,21 @@
       "fullName": "hyperdrive probe dex",
       "oracleUpdater": null,
       "grants": {}
+    },
+    "wate": {
+      "fullName": "Watermelon",
+      "oracleUpdater": null,
+      "grants": {}
+    },
+    "vqx": {
+      "fullName": "Venue Lab",
+      "oracleUpdater": null,
+      "grants": {}
+    },
+    "nyaf": {
+      "fullName": "QA transfer dex",
+      "oracleUpdater": null,
+      "grants": {}
     }
   },
   "venues": {
@@ -4070,7 +4085,7 @@
     "abac": 7,
     "flp": 20,
     "xcds": 5,
-    "catm": 12,
+    "ap": 12,
     "adf": 2,
     "of": 9,
     "abad": 7,
@@ -4095,13 +4110,13 @@
     "oxyz": 1,
     "qn": 1,
     "ai": 4,
-    "spcl": 7,
+    "catm": 12,
+    "spcl": 1,
     "ay": 4,
     "ddty": 1,
     "miau": 2,
     "xft": 1,
-    "dadu": 2,
-    "ap": 12
+    "dadu": 2
   },
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",

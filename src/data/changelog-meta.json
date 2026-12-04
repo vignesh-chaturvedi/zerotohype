@@ -1,6 +1,6 @@
 {
   "trackingSince": "2026-10-21T18:49:41.544Z",
-  "lastRun": "2026-12-04T07:51:18.210Z",
+  "lastRun": "2026-12-04T20:44:02.125Z",
   "counts": {
     "mainnet": {
       "perps": 179,
@@ -10,7 +10,7 @@
     },
     "testnet": {
       "perps": 159,
-      "dexs": 289,
+      "dexs": 292,
       "venues": 74,
       "templates": 71
     },

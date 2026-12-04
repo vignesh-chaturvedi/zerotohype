@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-04T20:44:02.125Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `wate` (Watermelon)"
+  },
+  {
+    "time": "2026-12-04T20:44:02.125Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `vqx` (Venue Lab)"
+  },
+  {
+    "time": "2026-12-04T20:44:02.125Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `nyaf` (QA transfer dex)"
+  },
+  {
     "time": "2026-12-04T07:51:18.210Z",
     "network": "docs",
     "area": "docs",
