@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-04T07:51:18.210Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [HIP-3 deployer actions](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions)"
+  },
+  {
     "time": "2026-12-02T02:10:39.447Z",
     "network": "mainnet",
     "area": "HIP-4",
