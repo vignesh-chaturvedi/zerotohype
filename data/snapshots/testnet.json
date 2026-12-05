@@ -2953,8 +2953,7 @@
       "grants": {
         "setOracle": [
           "0x40e85e4ac738614446309ad910c76b948bb42a85",
-          "0x80060fe56a7a2fdd8c934a28b85100aae92e2294",
-          "0xc2811b586a30c53f8fccec9015d92682d0a0d07d"
+          "0x80060fe56a7a2fdd8c934a28b85100aae92e2294"
         ]
       }
     },
@@ -4039,11 +4038,20 @@
       "fullName": "QA transfer dex",
       "oracleUpdater": null,
       "grants": {}
+    },
+    "hsmx": {
+      "fullName": "HypeStrat Markets eXchange",
+      "oracleUpdater": null,
+      "grants": {
+        "{\"hip3Star\":\"setOracle\"}": [
+          "0x8c1655a37a3e434346831a7de0fd813e1c25a2a7"
+        ]
+      }
     }
   },
   "venues": {
     "ao": 6,
-    "ae": 16,
+    "beat": 20,
     "wren": 16,
     "au": 16,
     "protocol": 112,
@@ -4059,13 +4067,13 @@
     "aq": 20,
     "aa": 4,
     "sdn": 7,
+    "catm": 12,
     "kelp": 9,
     "cat": 16,
     "hehe": 6,
     "txyc": 20,
     "txya": 20,
     "at": 9,
-    "beat": 20,
     "tyzz": 20,
     "ax": 8,
     "abaa": 10,
@@ -4110,12 +4118,12 @@
     "oxyz": 1,
     "qn": 1,
     "ai": 4,
-    "catm": 12,
     "spcl": 1,
     "ay": 4,
     "ddty": 1,
     "miau": 2,
     "xft": 1,
+    "ae": 8,
     "dadu": 2
   },
   "templates": {
