@@ -4047,11 +4047,16 @@
           "0x8c1655a37a3e434346831a7de0fd813e1c25a2a7"
         ]
       }
+    },
+    "vqy": {
+      "fullName": "Venue Lab",
+      "oracleUpdater": null,
+      "grants": {}
     }
   },
   "venues": {
     "ao": 6,
-    "beat": 12,
+    "beat": 16,
     "wren": 16,
     "au": 16,
     "protocol": 112,
@@ -4067,14 +4072,13 @@
     "pdct": 4,
     "aa": 4,
     "sdn": 7,
-    "catm": 12,
     "kelp": 9,
     "flp": 20,
     "hehe": 6,
     "txyc": 20,
     "txya": 20,
     "at": 9,
-    "cat": 12,
+    "cat": 8,
     "tyzz": 20,
     "ax": 8,
     "abaa": 10,
@@ -4112,14 +4116,15 @@
     "mig": 20,
     "meow": 1,
     "qnh": 1,
-    "flip": 18,
+    "flip": 20,
     "zz": 9,
     "zzz": 1,
     "ak": 20,
     "oxyz": 1,
     "qn": 1,
     "ai": 4,
-    "spcl": 1,
+    "catm": 12,
+    "spcl": 4,
     "ay": 4,
     "ddty": 1,
     "miau": 2,
