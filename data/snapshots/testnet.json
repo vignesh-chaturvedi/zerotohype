@@ -4056,7 +4056,7 @@
   },
   "venues": {
     "ao": 6,
-    "beat": 16,
+    "flip": 19,
     "wren": 16,
     "au": 16,
     "protocol": 112,
@@ -4116,21 +4116,21 @@
     "mig": 20,
     "meow": 1,
     "qnh": 1,
-    "flip": 20,
+    "catm": 12,
     "zz": 9,
     "zzz": 1,
     "ak": 20,
     "oxyz": 1,
     "qn": 1,
     "ai": 4,
-    "catm": 12,
     "spcl": 4,
     "ay": 4,
     "ddty": 1,
+    "beat": 12,
     "miau": 2,
     "xft": 1,
     "dadu": 2,
-    "aq": 12
+    "aq": 8
   },
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",
