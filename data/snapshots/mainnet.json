@@ -1161,6 +1161,9 @@
         "setOracle": [
           "0x764ed9d59c91a2c653fd50c43585917366244335",
           "0x8888888c43cbb7e1c4132542e46831bffd866ed3"
+        ],
+        "setFundingInterestRates": [
+          "0x764ed9d59c91a2c653fd50c43585917366244335"
         ]
       }
     },
@@ -1248,10 +1251,10 @@
     }
   },
   "venues": {
-    "out": 139,
-    "skew": 107,
-    "fox": 17,
-    "protocol": 8
+    "out": 195,
+    "skew": 113,
+    "protocol": 8,
+    "fox": 12
   },
   "templates": {
     "aiModelHeadToHead": "16e36658a5f0",

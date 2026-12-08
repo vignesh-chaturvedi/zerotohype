@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-08T01:54:48.332Z",
+    "network": "mainnet",
+    "area": "HIP-3",
+    "summary": "`para`: `setFundingInterestRates` granted to 0x764e…4335"
+  },
+  {
+    "time": "2026-12-08T01:54:48.332Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `tst` (test)"
+  },
+  {
     "time": "2026-12-06T20:25:12.679Z",
     "network": "testnet",
     "area": "HIP-3",
