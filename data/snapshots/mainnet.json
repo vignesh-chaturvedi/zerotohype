@@ -813,7 +813,7 @@
       "delisted": true
     },
     "XPL": {
-      "maxLeverage": 10,
+      "maxLeverage": 5,
       "delisted": false
     },
     "WLFI": {
@@ -1251,10 +1251,10 @@
     }
   },
   "venues": {
-    "out": 195,
+    "out": 199,
+    "fox": 12,
     "skew": 113,
-    "protocol": 8,
-    "fox": 12
+    "protocol": 8
   },
   "templates": {
     "aiModelHeadToHead": "16e36658a5f0",

@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-08T18:11:55.405Z",
+    "network": "mainnet",
+    "area": "perps",
+    "summary": "`XPL` max leverage changed from 10× to 5×"
+  },
+  {
+    "time": "2026-12-08T18:11:55.405Z",
+    "network": "testnet",
+    "area": "perps",
+    "summary": "`XPL` max leverage changed from 10× to 5×"
+  },
+  {
     "time": "2026-12-08T01:54:48.332Z",
     "network": "mainnet",
     "area": "HIP-3",

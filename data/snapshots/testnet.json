@@ -729,7 +729,7 @@
       "delisted": true
     },
     "XPL": {
-      "maxLeverage": 10,
+      "maxLeverage": 5,
       "delisted": false
     },
     "WLFI": {
