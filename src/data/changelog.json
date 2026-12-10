@@ -1,5 +1,29 @@
 [
   {
+    "time": "2026-12-10T14:22:59.698Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "`vqx`: `setOracle` granted to 0x70c9…8dfd"
+  },
+  {
+    "time": "2026-12-10T14:22:59.698Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Oracle](https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/oracle)"
+  },
+  {
+    "time": "2026-12-10T14:22:59.698Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Interacting with HyperCore](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm/interacting-with-hypercore)"
+  },
+  {
+    "time": "2026-12-10T14:22:59.698Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Foundation non-validating node](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node)"
+  },
+  {
     "time": "2026-12-08T18:11:55.405Z",
     "network": "mainnet",
     "area": "perps",

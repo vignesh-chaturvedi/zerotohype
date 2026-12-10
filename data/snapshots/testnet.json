@@ -4032,7 +4032,11 @@
     "vqx": {
       "fullName": "Venue Lab",
       "oracleUpdater": null,
-      "grants": {}
+      "grants": {
+        "setOracle": [
+          "0x70c90259280d95464386617473306ec6b9a18dfd"
+        ]
+      }
     },
     "nyaf": {
       "fullName": "QA transfer dex",
@@ -4074,7 +4078,7 @@
     "ac": 1,
     "out": 9,
     "ad": 6,
-    "game": 12,
+    "ae": 20,
     "aa": 4,
     "sdn": 7,
     "kelp": 9,
@@ -4083,7 +4087,6 @@
     "txyc": 20,
     "txya": 20,
     "at": 9,
-    "ae": 8,
     "tyzz": 20,
     "ax": 8,
     "abaa": 10,
@@ -4100,6 +4103,7 @@
     "st": 1,
     "lo": 6,
     "abac": 7,
+    "game": 20,
     "xcds": 5,
     "ap": 12,
     "cat": 12,
@@ -4114,7 +4118,7 @@
     "pgn": 3,
     "momo": 5,
     "omen": 6,
-    "aq": 20,
+    "aq": 12,
     "dorn": 8,
     "txyb": 20,
     "ali": 3,
@@ -4130,7 +4134,7 @@
     "ai": 4,
     "catm": 12,
     "spcl": 4,
-    "beat": 12,
+    "beat": 8,
     "ay": 4,
     "ddty": 1,
     "miau": 2,
