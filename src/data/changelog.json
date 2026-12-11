@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-11T09:10:56.954Z",
+    "network": "testnet",
+    "area": "HIP-4",
+    "summary": "HIP-4 venue has no live outcomes any more: `pdct`"
+  },
+  {
     "time": "2026-12-10T14:22:59.698Z",
     "network": "testnet",
     "area": "HIP-3",
