@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-12T05:48:54.131Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "`vqy`: `{\"hip3Star\":\"setOracle\"}` granted to 0x91f6…3ce2"
+  },
+  {
+    "time": "2026-12-12T05:48:54.131Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Portfolio margin](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin)"
+  },
+  {
     "time": "2026-12-11T09:10:56.954Z",
     "network": "testnet",
     "area": "HIP-4",

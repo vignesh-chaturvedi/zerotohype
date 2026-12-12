@@ -4055,7 +4055,11 @@
     "vqy": {
       "fullName": "Venue Lab",
       "oracleUpdater": null,
-      "grants": {}
+      "grants": {
+        "{\"hip3Star\":\"setOracle\"}": [
+          "0x91f663dc63572f00988eb096073f894cbcb63ce2"
+        ]
+      }
     },
     "tst": {
       "fullName": "test",
@@ -4103,9 +4107,10 @@
     "st": 1,
     "lo": 6,
     "abac": 7,
-    "game": 20,
+    "cat": 12,
     "xcds": 5,
     "ap": 12,
+    "catm": 12,
     "adf": 2,
     "of": 9,
     "abad": 7,
@@ -4116,7 +4121,8 @@
     "layr": 3,
     "pgn": 3,
     "momo": 5,
-    "omen": 6,
+    "omen": 5,
+    "game": 16,
     "dorn": 8,
     "txyb": 20,
     "ali": 3,
@@ -4129,9 +4135,7 @@
     "oxyz": 1,
     "qn": 1,
     "ai": 4,
-    "catm": 12,
-    "spcl": 4,
-    "cat": 12,
+    "spcl": 7,
     "ay": 4,
     "ddty": 1,
     "miau": 2,
