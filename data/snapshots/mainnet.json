@@ -1251,9 +1251,9 @@
     }
   },
   "venues": {
-    "out": 198,
+    "out": 191,
     "skew": 110,
-    "fox": 4,
+    "fox": 12,
     "protocol": 8
   },
   "templates": {
