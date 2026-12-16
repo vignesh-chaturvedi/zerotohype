@@ -4065,6 +4065,15 @@
       "fullName": "test",
       "oracleUpdater": null,
       "grants": {}
+    },
+    "io": {
+      "fullName": "EntropyIO testnet",
+      "oracleUpdater": "0x3de0cf6da9033640db25c121083372e08e0fc200",
+      "grants": {
+        "setOracle": [
+          "0x3de0cf6da9033640db25c121083372e08e0fc200"
+        ]
+      }
     }
   },
   "venues": {
@@ -4086,7 +4095,7 @@
     "aa": 4,
     "sdn": 7,
     "kelp": 9,
-    "game": 20,
+    "catm": 12,
     "hehe": 6,
     "txyc": 20,
     "txya": 20,
@@ -4121,28 +4130,28 @@
     "pgn": 3,
     "momo": 5,
     "omen": 5,
+    "game": 12,
     "dorn": 8,
     "txyb": 20,
     "ali": 3,
     "mig": 20,
     "meow": 1,
     "qnh": 1,
-    "beat": 20,
+    "beat": 16,
     "zz": 9,
     "zzz": 1,
     "ak": 20,
     "oxyz": 1,
     "qn": 1,
     "ai": 4,
-    "catm": 12,
     "spcl": 4,
-    "ae": 20,
     "ay": 4,
     "ddty": 1,
     "cat": 8,
     "miau": 2,
     "xft": 1,
-    "dadu": 2
+    "dadu": 2,
+    "ae": 16
   },
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",
