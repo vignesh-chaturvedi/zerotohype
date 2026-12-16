@@ -346,7 +346,7 @@
     },
     "for-developers/api/rate-limits-and-user-limits": {
       "title": "Rate limits and user limits",
-      "hash": "394de0b0bc42"
+      "hash": "194e542f2322"
     },
     "for-developers/api/activation-gas-fee": {
       "title": "Activation gas fee",
@@ -370,7 +370,7 @@
     },
     "for-developers/api/hip-3-deployer-actions": {
       "title": "HIP-3 deployer actions",
-      "hash": "15856025db24"
+      "hash": "059c27dd1431"
     },
     "for-developers/api/hip-4-deployer-actions": {
       "title": "HIP-4 deployer actions",
