@@ -614,7 +614,7 @@
     },
     "PNUT": {
       "maxLeverage": 3,
-      "delisted": false
+      "delisted": true
     },
     "XLM": {
       "maxLeverage": 5,
@@ -1251,10 +1251,10 @@
     }
   },
   "venues": {
-    "out": 169,
-    "fox": 10,
-    "skew": 110,
-    "protocol": 8
+    "out": 195,
+    "skew": 112,
+    "protocol": 8,
+    "fox": 10
   },
   "templates": {
     "aiModelHeadToHead": "16e36658a5f0",

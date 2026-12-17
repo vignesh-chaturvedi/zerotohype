@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-17T12:54:44.166Z",
+    "network": "mainnet",
+    "area": "perps",
+    "summary": "Perp delisted: `PNUT`"
+  },
+  {
+    "time": "2026-12-17T12:54:44.166Z",
+    "network": "testnet",
+    "area": "perps",
+    "summary": "Perp delisted: `PNUT`"
+  },
+  {
     "time": "2026-12-17T05:44:11.228Z",
     "network": "docs",
     "area": "docs",
