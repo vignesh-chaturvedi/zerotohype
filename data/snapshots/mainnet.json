@@ -1253,8 +1253,9 @@
   "venues": {
     "out": 195,
     "skew": 112,
+    "fox": 10,
     "protocol": 8,
-    "fox": 10
+    "port": 3
   },
   "templates": {
     "aiModelHeadToHead": "16e36658a5f0",

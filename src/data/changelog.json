@@ -1,5 +1,149 @@
 [
   {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "mainnet",
+    "area": "HIP-4",
+    "summary": "New HIP-4 venue with live outcomes: `port` (3)"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `zeph` (Zeph)"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `tarn` (Tarn)"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `awardCandidate2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `awardEntryWins2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `awardWinner2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `companyNextExecutive2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `companyNextExecutivePerson2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `policyRateBucket2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `policyRateDecision4`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `policyRateDecrease4`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `policyRateIncrease4`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `policyRateLadder2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `policyRateNoChange4`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsContestDraw6`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsContestParticipant6`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsContestResult6`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsContestWinner8`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsOverUnderMarket2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsScalarMarket4`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsSpread2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsTotal2`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsTournamentParticipant5`"
+  },
+  {
+    "time": "2026-12-17T21:59:31.985Z",
+    "network": "testnet",
+    "area": "templates",
+    "summary": "New outcome template: `sportsTournamentWinner5`"
+  },
+  {
     "time": "2026-12-17T12:54:44.166Z",
     "network": "mainnet",
     "area": "perps",

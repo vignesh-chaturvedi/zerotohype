@@ -4074,6 +4074,25 @@
           "0x3de0cf6da9033640db25c121083372e08e0fc200"
         ]
       }
+    },
+    "zeph": {
+      "fullName": "Zeph",
+      "oracleUpdater": "0x5b080c39c7767fc375a5a2968b6bfdb481183c6e",
+      "grants": {
+        "setOracle": [
+          "0x5b080c39c7767fc375a5a2968b6bfdb481183c6e"
+        ]
+      }
+    },
+    "tarn": {
+      "fullName": "Tarn",
+      "oracleUpdater": "0x1ec1b130ff9948c07209c9b1f4e426c6127da70a",
+      "grants": {
+        "setOracle": [
+          "0x1ec1b130ff9948c07209c9b1f4e426c6127da70a",
+          "0x7d3e95182be2e63bd19b78d63236669d3afd610f"
+        ]
+      }
     }
   },
   "venues": {
@@ -4145,7 +4164,7 @@
     "qn": 1,
     "ai": 4,
     "catm": 12,
-    "spcl": 4,
+    "spcl": 5,
     "ay": 4,
     "ddty": 1,
     "miau": 2,
@@ -4156,9 +4175,12 @@
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",
     "awardCandidate": "a5f8710eb3c0",
+    "awardCandidate2": "151b5f8bca98",
     "awardEntryWins": "27828150b6ac",
+    "awardEntryWins2": "8059c5312506",
     "awardOther": "50e3815159d6",
     "awardWinner": "dcf65637cedf",
+    "awardWinner2": "08bd309ba346",
     "binaryPrice": "22eee104e0d3",
     "binaryPrice2": "1c4c7bd83987",
     "binaryPrice4": "2311e7a356c5",
@@ -4168,22 +4190,30 @@
     "companyIpoConfirmed": "a8be8cc36393",
     "companyIpoFirstDayMarketCap": "9ef2b925bbac",
     "companyNextExecutive": "01cb7f4fae7f",
+    "companyNextExecutive2": "5d647ed2b67f",
     "companyNextExecutiveOther": "826665017dc6",
     "companyNextExecutivePerson": "b4704c69139a",
+    "companyNextExecutivePerson2": "96d65f1fb9ab",
     "policyRateBucket": "8641dccb8adc",
+    "policyRateBucket2": "4e0f4bda66cf",
     "policyRateDecision": "344bf2cf0ae7",
     "policyRateDecision2": "fd8461d92f84",
     "policyRateDecision3": "b37b7eed6c7a",
+    "policyRateDecision4": "f1d1b60bfc5c",
     "policyRateDecrease": "807c9ecf5bca",
     "policyRateDecrease2": "95807249e6e1",
     "policyRateDecrease3": "959d4d6d95b2",
+    "policyRateDecrease4": "4be9bb1bf01f",
     "policyRateIncrease": "58d5bbc19f3f",
     "policyRateIncrease2": "eed64cf71795",
     "policyRateIncrease3": "822781dcf2a4",
+    "policyRateIncrease4": "543a326b9cc8",
     "policyRateLadder": "b9e4cf1b2c6a",
+    "policyRateLadder2": "04370ec22eca",
     "policyRateNoChange": "f06c51626e59",
     "policyRateNoChange2": "7f453612704a",
     "policyRateNoChange3": "12165d388e6b",
+    "policyRateNoChange4": "4b2d28c40365",
     "priceTouch": "caef469a30ca",
     "priceTouch2": "904ee51ff9b2",
     "scalarPrice3": "cc41838f8dbb",
@@ -4194,16 +4224,19 @@
     "sportsContestDraw3": "f917dbbc1192",
     "sportsContestDraw4": "247ceeaeacca",
     "sportsContestDraw5": "e16278d96984",
+    "sportsContestDraw6": "256e7cdec862",
     "sportsContestParticipant": "5906ef0925a2",
     "sportsContestParticipant2": "9a36fa28e0ec",
     "sportsContestParticipant3": "7ade5f3e3ccd",
     "sportsContestParticipant4": "98a4b108b4c7",
     "sportsContestParticipant5": "dadc3de3aab5",
+    "sportsContestParticipant6": "88c26e0379f0",
     "sportsContestResult": "95217f0f4de9",
     "sportsContestResult2": "feed205e00a6",
     "sportsContestResult3": "7fe3d1b8fdd5",
     "sportsContestResult4": "40c46bc67d98",
     "sportsContestResult5": "f786cf608cdf",
+    "sportsContestResult6": "bc79007b28f8",
     "sportsContestWinner": "1d3770e72303",
     "sportsContestWinner2": "5dd9c38caff7",
     "sportsContestWinner3": "c4a2a8d65b1d",
@@ -4211,19 +4244,26 @@
     "sportsContestWinner5": "af72f0748e21",
     "sportsContestWinner6": "7247dec3e9ea",
     "sportsContestWinner7": "1e6fc0749e7d",
+    "sportsContestWinner8": "4c8ecc9cdb60",
     "sportsOverUnderMarket": "a54e7c60ba1c",
+    "sportsOverUnderMarket2": "28f6ea0f14fe",
     "sportsScalarMarket": "0d3c44da1c07",
     "sportsScalarMarket2": "4e7a1be112fa",
     "sportsScalarMarket3": "4cd9602e7c72",
+    "sportsScalarMarket4": "a2af43f5fcb2",
     "sportsSpread": "08978c5a06fa",
+    "sportsSpread2": "5ab8c5440163",
     "sportsTotal": "169333d32af4",
+    "sportsTotal2": "523e47343f60",
     "sportsTournamentParticipant": "55d3afc66053",
     "sportsTournamentParticipant2": "ece3d02af620",
     "sportsTournamentParticipant3": "0704cf11f115",
     "sportsTournamentParticipant4": "43d343c43763",
+    "sportsTournamentParticipant5": "4a61038043d5",
     "sportsTournamentWinner": "a9700b686a5c",
     "sportsTournamentWinner2": "c44c943b654a",
     "sportsTournamentWinner3": "84e316061772",
-    "sportsTournamentWinner4": "256dbe766639"
+    "sportsTournamentWinner4": "256dbe766639",
+    "sportsTournamentWinner5": "c6d7d3322f91"
   }
 }
