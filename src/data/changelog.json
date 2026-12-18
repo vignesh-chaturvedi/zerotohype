@@ -1,5 +1,41 @@
 [
   {
+    "time": "2026-12-18T12:34:47.767Z",
+    "network": "mainnet",
+    "area": "perps",
+    "summary": "`FARTCOIN` max leverage changed from 10× to 5×"
+  },
+  {
+    "time": "2026-12-18T12:34:47.767Z",
+    "network": "mainnet",
+    "area": "HIP-4",
+    "summary": "HIP-4 venue has no live outcomes any more: `port`"
+  },
+  {
+    "time": "2026-12-18T12:34:47.767Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [How to start trading](https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading)"
+  },
+  {
+    "time": "2026-12-18T12:34:47.767Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [How to use the HyperEVM](https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-use-the-hyperevm)"
+  },
+  {
+    "time": "2026-12-18T12:34:47.767Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Rate limits and user limits](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits)"
+  },
+  {
+    "time": "2026-12-18T12:34:47.767Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [HIP-3 deployer actions](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions)"
+  },
+  {
     "time": "2026-12-18T05:11:58.543Z",
     "network": "testnet",
     "area": "perps",

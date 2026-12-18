@@ -661,7 +661,7 @@
       "delisted": false
     },
     "FARTCOIN": {
-      "maxLeverage": 10,
+      "maxLeverage": 5,
       "delisted": false
     },
     "AI16Z": {
@@ -1251,11 +1251,10 @@
     }
   },
   "venues": {
-    "out": 186,
+    "out": 197,
     "skew": 112,
-    "fox": 11,
-    "port": 1,
-    "protocol": 8
+    "protocol": 8,
+    "fox": 10
   },
   "templates": {
     "aiModelHeadToHead": "16e36658a5f0",

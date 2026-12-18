@@ -18,11 +18,11 @@
     },
     "onboarding/how-to-start-trading": {
       "title": "How to start trading",
-      "hash": "47d8625e1534"
+      "hash": "985c7c19167a"
     },
     "onboarding/how-to-use-the-hyperevm": {
       "title": "How to use the HyperEVM",
-      "hash": "c0f18edab581"
+      "hash": "488619dd3eb1"
     },
     "onboarding/how-to-stake-hype": {
       "title": "How to stake HYPE",
@@ -346,7 +346,7 @@
     },
     "for-developers/api/rate-limits-and-user-limits": {
       "title": "Rate limits and user limits",
-      "hash": "194e542f2322"
+      "hash": "bd796cfb9414"
     },
     "for-developers/api/activation-gas-fee": {
       "title": "Activation gas fee",
@@ -370,7 +370,7 @@
     },
     "for-developers/api/hip-3-deployer-actions": {
       "title": "HIP-3 deployer actions",
-      "hash": "059c27dd1431"
+      "hash": "73323f2cca18"
     },
     "for-developers/api/hip-4-deployer-actions": {
       "title": "HIP-4 deployer actions",
