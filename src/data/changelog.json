@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-18T05:11:58.543Z",
+    "network": "testnet",
+    "area": "perps",
+    "summary": "`FARTCOIN` max leverage changed from 10× to 5×"
+  },
+  {
     "time": "2026-12-17T21:59:31.985Z",
     "network": "mainnet",
     "area": "HIP-4",
