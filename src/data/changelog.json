@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-19T11:55:55.456Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Foundation non-validating node](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node)"
+  },
+  {
     "time": "2026-12-19T05:01:24.691Z",
     "network": "mainnet",
     "area": "HIP-4",
