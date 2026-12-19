@@ -1251,11 +1251,11 @@
     }
   },
   "venues": {
-    "out": 203,
+    "out": 186,
     "skew": 116,
-    "fox": 58,
     "port": 4,
-    "protocol": 8
+    "protocol": 8,
+    "fox": 30
   },
   "templates": {
     "aiModelHeadToHead": "16e36658a5f0",
