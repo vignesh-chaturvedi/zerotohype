@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-19T05:01:24.691Z",
+    "network": "mainnet",
+    "area": "HIP-4",
+    "summary": "New HIP-4 venue with live outcomes: `port` (5)"
+  },
+  {
+    "time": "2026-12-19T05:01:24.691Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [HIP-3 deployer actions](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/hip-3-deployer-actions)"
+  },
+  {
+    "time": "2026-12-19T05:01:24.691Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page removed: HIP-3 deployer actions"
+  },
+  {
     "time": "2026-12-18T12:34:47.767Z",
     "network": "mainnet",
     "area": "perps",

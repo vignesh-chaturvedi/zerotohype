@@ -370,15 +370,11 @@
     },
     "for-developers/api/hip-3-deployer-actions": {
       "title": "HIP-3 deployer actions",
-      "hash": "73323f2cca18"
+      "hash": "cdfc33c0c670"
     },
     "for-developers/api/hip-4-deployer-actions": {
       "title": "HIP-4 deployer actions",
       "hash": "0dc8991cf4b1"
-    },
-    "for-developers/api/hip-3-deployer-actions-1": {
-      "title": "HIP-3 deployer actions",
-      "hash": "29dabaec3f3a"
     },
     "for-developers/hyperevm": {
       "title": "HyperEVM",
