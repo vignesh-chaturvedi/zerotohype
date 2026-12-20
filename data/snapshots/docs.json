@@ -306,7 +306,7 @@
     },
     "for-developers/api/info-endpoint": {
       "title": "Info endpoint",
-      "hash": "ac54310fb667"
+      "hash": "52d48170cda7"
     },
     "for-developers/api/info-endpoint/perpetuals": {
       "title": "Perpetuals",
@@ -318,7 +318,11 @@
     },
     "for-developers/api/exchange-endpoint": {
       "title": "Exchange endpoint",
-      "hash": "82a6f7c69c32"
+      "hash": "cb7a431f67b2"
+    },
+    "for-developers/api/core-endpoint": {
+      "title": "Core endpoint",
+      "hash": "ce93f9a30492"
     },
     "for-developers/api/websocket": {
       "title": "Websocket",

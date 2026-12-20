@@ -1,5 +1,29 @@
 [
   {
+    "time": "2026-12-20T17:15:07.221Z",
+    "network": "testnet",
+    "area": "HIP-4",
+    "summary": "HIP-4 venue has no live outcomes any more: `aq`"
+  },
+  {
+    "time": "2026-12-20T17:15:07.221Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Info endpoint](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint)"
+  },
+  {
+    "time": "2026-12-20T17:15:07.221Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Exchange endpoint](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint)"
+  },
+  {
+    "time": "2026-12-20T17:15:07.221Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "New docs page: [Core endpoint](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/core-endpoint)"
+  },
+  {
     "time": "2026-12-20T04:52:24.181Z",
     "network": "testnet",
     "area": "HIP-4",
