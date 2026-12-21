@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-21T15:00:15.023Z",
+    "network": "testnet",
+    "area": "HIP-4",
+    "summary": "New HIP-4 venue with live outcomes: `ae` (20)"
+  },
+  {
+    "time": "2026-12-21T15:00:15.023Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [HyperCore Tools](https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools/hypercore-tools)"
+  },
+  {
     "time": "2026-12-21T05:27:22.346Z",
     "network": "mainnet",
     "area": "HIP-4",
