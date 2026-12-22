@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-22T00:28:07.170Z",
+    "network": "testnet",
+    "area": "HIP-4",
+    "summary": "HIP-4 venue has no live outcomes any more: `beat`"
+  },
+  {
+    "time": "2026-12-22T00:28:07.170Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [How to start trading](https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading)"
+  },
+  {
     "time": "2026-12-21T15:00:15.023Z",
     "network": "testnet",
     "area": "HIP-4",
