@@ -4168,7 +4168,8 @@
     "miau": 2,
     "xft": 1,
     "dadu": 2,
-    "game": 16
+    "game": 20,
+    "aq": 16
   },
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",

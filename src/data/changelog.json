@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-22T13:53:31.576Z",
+    "network": "mainnet",
+    "area": "perps",
+    "summary": "Perp delisted: `APEX`"
+  },
+  {
+    "time": "2026-12-22T13:53:31.576Z",
+    "network": "mainnet",
+    "area": "HIP-4",
+    "summary": "New HIP-4 venue with live outcomes: `port` (51)"
+  },
+  {
+    "time": "2026-12-22T13:53:31.576Z",
+    "network": "testnet",
+    "area": "HIP-4",
+    "summary": "New HIP-4 venue with live outcomes: `aq` (16)"
+  },
+  {
     "time": "2026-12-22T00:28:07.170Z",
     "network": "testnet",
     "area": "HIP-4",

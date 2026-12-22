@@ -850,7 +850,7 @@
     },
     "APEX": {
       "maxLeverage": 3,
-      "delisted": false
+      "delisted": true
     },
     "2Z": {
       "maxLeverage": 3,
@@ -1251,10 +1251,11 @@
     }
   },
   "venues": {
-    "out": 209,
+    "out": 205,
     "skew": 112,
+    "protocol": 8,
     "fox": 70,
-    "protocol": 8
+    "port": 51
   },
   "templates": {
     "aiModelHeadToHead": "16e36658a5f0",
