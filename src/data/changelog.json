@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-22T22:59:40.902Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [How to start trading](https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading)"
+  },
+  {
     "time": "2026-12-22T13:53:31.576Z",
     "network": "mainnet",
     "area": "perps",

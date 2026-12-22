@@ -4111,12 +4111,13 @@
     "out": 9,
     "ad": 6,
     "aa": 4,
-    "sdn": 8,
+    "aq": 16,
     "kelp": 9,
     "hehe": 6,
     "txyc": 20,
     "txya": 20,
     "at": 9,
+    "sdn": 10,
     "tyzz": 20,
     "ax": 8,
     "abaa": 10,
@@ -4168,8 +4169,7 @@
     "miau": 2,
     "xft": 1,
     "dadu": 2,
-    "game": 20,
-    "aq": 16
+    "game": 20
   },
   "templates": {
     "aiModelHeadToHead": "26f05b54ca2e",
