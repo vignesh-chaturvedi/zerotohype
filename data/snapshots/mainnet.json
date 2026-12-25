@@ -1251,10 +1251,10 @@
     }
   },
   "venues": {
-    "out": 182,
+    "out": 179,
     "port": 47,
     "skew": 109,
-    "fox": 40,
+    "fox": 39,
     "protocol": 8
   },
   "templates": {
