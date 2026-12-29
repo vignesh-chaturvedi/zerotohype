@@ -4109,7 +4109,7 @@
   "venues": {
     "ao": 6,
     "beat": 20,
-    "wren": 19,
+    "wren": 15,
     "au": 16,
     "protocol": 112,
     "ag": 1,
@@ -4148,7 +4148,7 @@
     "st": 1,
     "lo": 6,
     "abac": 7,
-    "econ": 8,
+    "econ": 20,
     "ap": 12,
     "adf": 2,
     "ae": 20,
@@ -4167,6 +4167,7 @@
     "mig": 20,
     "meow": 1,
     "qnh": 1,
+    "game": 20,
     "zz": 9,
     "zzz": 1,
     "flp": 20,
@@ -4182,7 +4183,6 @@
     "miau": 2,
     "xft": 1,
     "dadu": 2,
-    "game": 20,
     "pdct": 20
   },
   "templates": {
