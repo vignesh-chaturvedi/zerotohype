@@ -4071,7 +4071,8 @@
       "oracleUpdater": "0x3de0cf6da9033640db25c121083372e08e0fc200",
       "grants": {
         "setOracle": [
-          "0x3de0cf6da9033640db25c121083372e08e0fc200"
+          "0x3de0cf6da9033640db25c121083372e08e0fc200",
+          "0x88888888f6858864bc71aa43a306fa4a9d776ac8"
         ]
       }
     },

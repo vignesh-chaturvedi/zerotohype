@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-29T01:48:05.276Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "`io`: `setOracle` granted to 0x8888…6ac8"
+  },
+  {
     "time": "2026-12-28T16:30:25.542Z",
     "network": "testnet",
     "area": "HIP-3",
