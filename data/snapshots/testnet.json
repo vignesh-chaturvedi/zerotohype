@@ -4099,12 +4099,17 @@
       "fullName": "ZProbe Dex",
       "oracleUpdater": null,
       "grants": {}
+    },
+    "zst": {
+      "fullName": "ZStar Dex",
+      "oracleUpdater": null,
+      "grants": {}
     }
   },
   "venues": {
     "ao": 6,
     "beat": 20,
-    "wren": 12,
+    "wren": 19,
     "au": 16,
     "protocol": 112,
     "ag": 1,

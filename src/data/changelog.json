@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-29T14:56:00.664Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "New HIP-3 DEX: `zst` (ZStar Dex)"
+  },
+  {
     "time": "2026-12-29T01:48:05.276Z",
     "network": "testnet",
     "area": "HIP-3",
