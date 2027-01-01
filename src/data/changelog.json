@@ -1,5 +1,11 @@
 [
   {
+    "time": "2027-01-01T19:46:23.905Z",
+    "network": "docs",
+    "area": "docs",
+    "summary": "Docs page edited: [Hyperliquid 101 for non-crypto audiences](https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/hyperliquid-101-for-non-crypto-audiences)"
+  },
+  {
     "time": "2027-01-01T06:43:37.000Z",
     "network": "testnet",
     "area": "HIP-3",
