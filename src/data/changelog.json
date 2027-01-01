@@ -1,5 +1,17 @@
 [
   {
+    "time": "2027-01-01T06:43:37.000Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "`lob`: `setOracle` granted to 0x9dbb…0314"
+  },
+  {
+    "time": "2027-01-01T06:43:37.000Z",
+    "network": "testnet",
+    "area": "HIP-3",
+    "summary": "`lob`: `setOracle` revoked from 0x40e8…2a85"
+  },
+  {
     "time": "2026-12-29T14:56:00.664Z",
     "network": "testnet",
     "area": "HIP-3",

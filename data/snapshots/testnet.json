@@ -3538,7 +3538,7 @@
       "grants": {
         "setOracle": [
           "0x3de0cf6da9033640db25c121083372e08e0fc200",
-          "0x40e85e4ac738614446309ad910c76b948bb42a85",
+          "0x9dbb5d1233b39ee92cab91412d0061423fcb0314",
           "0xc2811b586a30c53f8fccec9015d92682d0a0d07d"
         ]
       }
@@ -4109,7 +4109,7 @@
   "venues": {
     "ao": 6,
     "beat": 20,
-    "wren": 17,
+    "wren": 19,
     "au": 16,
     "protocol": 112,
     "ag": 1,
@@ -4121,7 +4121,7 @@
     "ac": 1,
     "out": 9,
     "ad": 6,
-    "flip": 20,
+    "flip": 19,
     "aa": 4,
     "econ": 20,
     "flp": 20,
